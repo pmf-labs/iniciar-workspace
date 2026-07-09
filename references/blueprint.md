@@ -16,7 +16,7 @@ O blueprint é o contrato entre você e a pessoa: o que vai ser construído, por
 - **Mundo único → proponha a estrutura achatada por padrão** (sem a camada de workspace — ver "Variante achatada" em `references/tiers.md`) e diga em 1 linha por que é mais simples. A escolha achatada × em camadas entra na pergunta de aprovação.
 - **Não renomeie as pastas canônicas** (`projetos/`, `outputs/`, `_obsoleto/`) — regras, checklist e templates referenciam esses nomes, e renomear quebra a consistência. Adapte a **linguagem**, não a pasta: para um consultor, descreva `projetos/` como "um projeto por cliente" no CLAUDE.md e na conversa.
 - Uma rodada de ajustes é normal; duas é sinal de que a entrevista falhou em algo — pergunte diretamente o que incomoda em vez de propor variações às cegas.
-- Se a pessoa pedir o tier acima do recomendado, aceite e diga o custo em uma linha ("mais peças para manter — o guia de manutenção cobre").
+- Se a pessoa pedir o tamanho um degrau acima do recomendado, aceite e diga o custo em uma linha ("mais peças para manter — o guia cobre"). Se pedir **dois degraus** acima (Starter → Completo), proponha o meio do caminho — "Intermediário agora; o Completo entra quando o hábito pegar" — mas a palavra final é dela.
 - Se pedir abaixo, aceite sem resistência: adoção vale mais que completude.
 
 ## Exemplo de apresentação (tier Starter, consultora com 2 mundos)

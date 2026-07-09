@@ -24,7 +24,7 @@
 As regras completas vivem em `.rules/`. As três inegociáveis:
 
 1. **Todo arquivo tem um lugar certo.** Trabalho de um projeto mora em `{{workspace-1}}/projetos/{nome}/outputs/`; trabalho avulso mora em `{{workspace-1}}/outputs/`. Nunca salvar na raiz.
-2. **Nenhuma versão se perde.** Antes de salvar uma versão nova, a anterior vai para `_obsoleto/`. Nomes: `descricao-v1`, `descricao-v2`…
+2. **Nenhuma versão se perde.** Antes de salvar uma versão nova, a anterior vai para a `_obsoleto/` mais próxima (a do projeto, ou a do workspace para trabalho avulso). Nomes: `descricao-v1`, `descricao-v2`…
 3. **Toda informação tem um endereço único.** Quando ela precisar aparecer em outro contexto, aponte para o original em vez de copiar — cópias divergem com o tempo.
 
 ## Mantenha este sistema atualizado

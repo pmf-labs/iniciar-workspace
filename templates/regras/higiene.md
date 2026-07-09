@@ -1,5 +1,5 @@
 # Regra — Higiene do workspace
-<!-- Tier Intermediário e Completo -->
+<!-- Tier Intermediário e Completo. Instrução ao construtor: no arquivo gerado, remova as menções a recursos que o tier construído não inclui (ex.: /auditoria-lite fora do Completo). -->
 
 Sujeira acumulada vira ruído nas respostas do Claude — um workspace bagunçado contamina o próprio assistente que deveria ajudar.
 

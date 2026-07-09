@@ -4,6 +4,8 @@ Objetivo: coletar o mínimo suficiente para montar o blueprint. Teto absoluto: *
 
 **Regra de corte:** antes de fazer qualquer pergunta, responda para si: "a resposta muda o blueprint?" Se não muda, pule.
 
+**Respostas vagas ("sei lá", "você que sabe", "acho que tudo"):** assuma o default conservador (a opção mais simples), **diga qual assumiu** e siga em frente — não repita a pergunta. Se a pessoa marcar vários mundos e não escolher prioridade no B2: proponha você o mundo que parece ter mais uso no dia a dia e confirme com uma única pergunta de sim/não.
+
 **Ficha da entrevista:** registre cada resposta numa ficha mental (ou rascunho) — ela alimenta os placeholders `{{...}}` dos templates na Fase 3.
 
 ---

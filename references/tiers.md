@@ -23,7 +23,7 @@ Nos exemplos abaixo, `{raiz}` é a pasta onde a skill foi ativada e `{workspace}
     └── _obsoleto/          ← versões antigas — nunca apagar
 ```
 
-- Os demais mundos citados na entrevista entram como tabela "Workspaces futuros" no CLAUDE.md da raiz.
+- Os demais mundos citados na entrevista entram como linhas "(futuro)" na tabela **Workspaces** do CLAUDE.md da raiz (formato indicado no comentário do template).
 
 ### Variante achatada (padrão para mundo único)
 
@@ -62,7 +62,7 @@ Se a pessoa tem **um mundo só**, a proposta padrão do blueprint é a estrutura
     └── .rules/                   ← regras específicas deste mundo (herdam da raiz)
 ```
 
-- Hierarquia de regras em **3 níveis**: `{raiz}/.rules/` (valem sempre) → `{workspace}/.rules/` (contexto do mundo) → `projetos/{nome}/.rules/` (específicas do projeto). Nível mais específico adiciona, nunca contradiz; exceção documentada com justificativa.
+- Hierarquia de regras em **3 níveis**: `{raiz}/.rules/` (valem sempre) → `{workspace}/.rules/` (contexto do mundo) → `projetos/{nome}/.rules/` (específicas do projeto). Nível mais específico adiciona, nunca contradiz; exceção documentada com justificativa. **Na variante achatada** o nível do meio não existe: use 2 níveis (raiz → projetos) e diga isso no blueprint.
 - `{workspace}/.rules/` nasce com um `LEIA-ME.md` de 3 linhas (gere na construção): "Regras específicas deste mundo. Herdam e nunca contradizem as da raiz. Exemplo de uso: uma regra de confidencialidade só deste contexto." — assim a pasta não nasce vazia nem sem propósito.
 - O CLAUDE.md da raiz ganha a seção **"Cadências"** com duas sugestões: revisão semanal (o que andou, o que trava) e auditoria quinzenal (via `auditoria-lite`).
 

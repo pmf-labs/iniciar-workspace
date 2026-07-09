@@ -23,7 +23,10 @@ Você vai conduzir a pessoa da pasta vazia ao workspace funcionando — estrutur
 Antes de qualquer pergunta de conteúdo:
 
 1. Detecte o sistema operacional (Windows/macOS/Linux) pelo ambiente.
-2. Verifique a pasta atual: precisa estar **vazia ou conter apenas esta skill**. Se houver outros arquivos, ofereça duas saídas: criar o workspace numa subpasta nova, ou parar para a pessoa escolher outra pasta. Nunca construa por cima de conteúdo existente.
+2. Verifique a pasta atual: precisa estar **vazia ou conter apenas esta skill**. Duas exceções e uma regra:
+   - Se a pasta contiver um **workspace já construído por esta skill** (há `CLAUDE.md` + `GUIA-DE-USO.md` na raiz), não é conteúdo estranho — siga o protocolo de **upgrade** em `references/manutencao.md`, seção "Upgrade".
+   - Se houver **outros arquivos**, ofereça três saídas: criar o workspace numa subpasta nova (sugira o nome `workspace/`), incorporar os arquivos existentes ao workspace novo (serão movidos para o lugar certo na construção), ou parar para a pessoa escolher outra pasta.
+   - Em qualquer caso: **nunca construa por cima nem apague conteúdo existente.**
 3. Pergunte (uma rodada só, múltipla escolha): onde está rodando (Claude Code / Claude Cowork — se a pessoa não souber distinguir, explique em 1 linha: é o aplicativo em que ela está falando com você agora), se usa ou pretende usar **Obsidian** (opcional de verdade — sem Obsidian, tudo funciona como pastas e markdown puros) e se quer **git** no workspace (se não souber o que é, a resposta é "não por enquanto").
 4. Anuncie a versão da skill (veja `CHANGELOG.md`) e o que vai acontecer: "vou te fazer entre 8 e 15 perguntas em 3 blocos, te mostrar a proposta, e só construir depois do seu OK". As perguntas deste preflight não contam no teto da entrevista.
 5. Se a skill estiver **solta dentro da pasta-alvo** (instalação pela rota universal do README), trate a pasta como vazia; ao final da Fase 5, ofereça mover a pasta da skill para o diretório de skills do usuário (`~/.claude/skills/`) ou mantê-la onde está.
@@ -57,7 +60,7 @@ Gere o `GUIA-DE-USO.md` na raiz do workspace a partir de `references/manutencao.
 ## Erros comuns a evitar
 
 - Construir sem aprovação do blueprint "para agilizar".
-- Entregar tier Completo para quem mal respondeu o Bloco C — peso mata adoção.
+- Entregar tier Completo a quem não pediu nem precisa — peso mata adoção. (Se a pessoa pedir explicitamente, avise o custo em 1 linha e respeite a escolha.)
 - Fazer 15 perguntas quando 9 bastavam — fadiga degrada as respostas.
 - Deixar `{{placeholder}}` sem preencher em arquivo gerado.
 - Criar dependência de Obsidian ou git quando a pessoa disse que não usa.

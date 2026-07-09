@@ -9,3 +9,5 @@ Um "workspace" é um mundo separado da sua vida (trabalho, pessoal, um cliente�
 5. Apague este LEIA-ME da cópia
 
 Ou simplesmente peça ao Claude: **"cria um workspace novo chamado X usando o template"** — ele faz os 5 passos.
+
+> Sua raiz é achatada (sem camada de workspace)? Então o segundo mundo pede uma migração para camadas antes — peça ao Claude: "migra minha raiz achatada para estrutura em camadas e cria o mundo X".

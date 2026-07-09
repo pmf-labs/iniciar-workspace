@@ -42,7 +42,7 @@ A skill é uma pasta. Instalar = colocar essa pasta no lugar onde o Claude procu
 3. Mova a pasta para o diretório de skills do seu usuário:
    - **Windows:** `C:\Users\SEU_USUARIO\.claude\skills\iniciar-workspace`
    - **macOS:** `/Users/SEU_USUARIO/.claude/skills/iniciar-workspace`
-   - Se a pasta `.claude\skills` não existir, crie (no Windows, pastas iniciadas por ponto podem ser criadas pelo Explorer digitando `.claude.` — o ponto final some — ou pelo terminal: `mkdir "$HOME/.claude/skills"`)
+   - Se a pasta `.claude\skills` não existir, crie as duas em sequência: primeiro `.claude` (no Explorer do Windows, digite o nome como `.claude.` — o ponto final desaparece), depois `skills` dentro dela. Pelo terminal (PowerShell no Windows, Terminal no Mac), um comando resolve: `mkdir "$HOME/.claude/skills"`
 4. Pronto. A skill fica disponível em qualquer pasta que você abrir no Claude Code.
 
 ### Rota 2 — git clone (para quem usa git)

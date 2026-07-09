@@ -23,6 +23,6 @@
 
 ## Como trabalhar aqui
 
-- Trabalho com começo-meio-fim → pasta própria em `projetos/{nome}/` com um `CLAUDE.md` curto (o que é, decisões, estado atual)
+- Trabalho com começo-meio-fim → pasta própria em `projetos/{nome}/`, contendo um `CLAUDE.md` curto (o que é, decisões, estado atual) e as pastas `outputs/` e `_obsoleto/`
 - Trabalho avulso → `outputs/`
 - Versões antigas → `_obsoleto/` (nunca apagar, nunca sobrescrever)
